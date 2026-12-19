@@ -111,7 +111,21 @@ Frontend technologies used primarily for integration support and full-stack coll
 - Microsoft Azure Data Fundamentals (DP-900)  
 - Microsoft Azure AI Fundamentals (AI-900)  
 - Microsoft Azure Fundamentals (AZ-900)  
-- Databricks Lakehouse Fundamentals  
+- Databricks Lakehouse Fundamentals
+
+### Recent Certifications
+
+<p align="center">
+  <img src="microsoft-elevate-educator-explorer.png" alt="Badge Microsoft Elevate Educator Explorer" width="180" />
+  &nbsp;&nbsp;
+  <img src="image-4074f8a4.png" alt="Badge Microsoft Applied Skills: Build an agent in Microsoft Copilot Studio" width="180" />
+</p>
+
+<p align="center">
+  <strong>Microsoft Elevate for Educators Explorer</strong>, 2026<br />
+  <strong>Microsoft Applied Skills: Build an agent in Microsoft Copilot Studio</strong>, APL-6006, 2026
+</p>
+
 
 ---
 
