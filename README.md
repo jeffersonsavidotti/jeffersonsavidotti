@@ -106,25 +106,17 @@ Frontend technologies used primarily for integration support and full-stack coll
 <img height="70" src="https://images.credly.com/size/220x220/images/4136ced8-75d5-4afb-8677-40b6236e2672/azure-ai-fundamentals-600x600.png"/>
 <img height="70" src="https://learn.microsoft.com/pt-br/media/learn/certification/badges/microsoft-certified-fundamentals-badge.svg"/>
 <img height="70" src="https://api.accredible.com/v1/frontend/credential_website_embed_image/badge/112693359"/>
+<img height="70" src="microsoft-elevate-educator-explorer.png"/>
+<img height="70" src="image-4074f8a4.png"/>
 </p>
 
 - Microsoft Azure Data Fundamentals (DP-900)  
 - Microsoft Azure AI Fundamentals (AI-900)  
 - Microsoft Azure Fundamentals (AZ-900)  
 - Databricks Lakehouse Fundamentals
+- Microsoft Elevate for Educators Explorer
+- Microsoft Applied Skills: Criar um agente no Microsoft Copilot Studio (APL-6006)
 
-### Recent Certifications
-
-<p align="center">
-  <img src="microsoft-elevate-educator-explorer.png" alt="Badge Microsoft Elevate Educator Explorer" width="180" />
-  &nbsp;&nbsp;
-  <img src="image-4074f8a4.png" alt="Badge Microsoft Applied Skills: Build an agent in Microsoft Copilot Studio" width="180" />
-</p>
-
-<p align="center">
-  <strong>Microsoft Elevate for Educators Explorer</strong>, 2026<br />
-  <strong>Microsoft Applied Skills: Build an agent in Microsoft Copilot Studio</strong>, APL-6006, 2026
-</p>
 
 
 ---
